@@ -1,0 +1,3 @@
+-- File ini opsional. Cara terbaik tetap menggunakan: php artisan migrate --seed
+-- Gunakan file ini hanya jika hosting tidak menyediakan terminal dan Anda ingin menyiapkan data via phpMyAdmin.
+-- Struktur tabel lengkap mengikuti migration Laravel di folder database/migrations.
